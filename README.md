@@ -3,11 +3,11 @@
 
 
 
-<h1 align="center">Hey 👋 I'm AMRANI Raihana</h1>
+<h1 align="center">Salut 👋 je suis AMRANI Raihana</h1>
 
 ###
 
-<p align="center">Passionate about the Web, AI and popularizing technology</p>
+<p align="center">Passionnée par le développement web front-end, AI .</p>
 
 ###
 
